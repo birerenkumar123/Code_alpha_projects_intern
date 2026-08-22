@@ -28,4 +28,8 @@ Accuracy / Precision / Recall / F1
 Best Model
         ↓
 Creditworthiness Prediction
+# Task 4 is Helathacre project and you can see  SImpel Data Scince Project 
+health care Project you can check all the resouser 
 
+# Task 3 is Mnist project use only CNN, ANN 
+click this link for kaggle:'https://www.kaggle.com/code/birenkumarnayak/cnn-project/edit'
